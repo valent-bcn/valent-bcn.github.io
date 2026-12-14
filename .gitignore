@@ -13,3 +13,7 @@ cv-latex/*.synctex.gz
 # Dependencies and build output
 node_modules/
 dist/
+*.tsbuildinfo
+
+# Local preview settings
+.claude/

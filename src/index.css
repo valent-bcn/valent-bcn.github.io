@@ -1,0 +1,13 @@
+@import 'tailwindcss';
+
+/* Palette taken from the LaTeX CV (cv-latex/). */
+@theme {
+  --color-mint: rgb(201 250 218);
+  --color-sky: rgb(177 220 237);
+  --color-periwinkle: rgb(151 189 252);
+  --color-ink: rgb(58 66 66);
+  --color-cocoa: rgb(92 72 64);
+  --color-body: rgb(55 55 55);
+  --color-muted: rgb(95 95 95);
+  --font-sans: Inter, Lato, ui-sans-serif, system-ui, sans-serif;
+}
