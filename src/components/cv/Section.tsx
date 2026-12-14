@@ -1,8 +1,10 @@
 import type { ReactNode } from 'react'
 
-export function Section({ title, children }: { title: string; children: ReactNode }) {
+type SectionProps = { id?: string; title: string; children: ReactNode }
+
+export function Section({ id, title, children }: SectionProps) {
   return (
-    <section className="mt-12">
+    <section id={id} className="mt-12 scroll-mt-4">
       <h2 className="mb-5 text-lg tracking-[0.18em] text-cocoa uppercase">{title}</h2>
       {children}
     </section>

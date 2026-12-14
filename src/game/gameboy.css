@@ -1,0 +1,231 @@
+/* Kiwi green Game Boy Color. The screen is 160 x 144, shown at 2x. */
+
+.gbc {
+  width: 100%;
+  max-width: 368px;
+  margin-inline: auto;
+  padding: 12px 14px 44px;
+  border: 2px solid #3f6b12;
+  border-radius: 18px 18px 64px 18px;
+  background: linear-gradient(160deg, #a6e23c, #7cc21f 55%, #63a414);
+  box-shadow:
+    inset 0 3px 6px #ffffff66,
+    0 10px 24px #0003;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.gbc button {
+  cursor: pointer;
+}
+
+.gbc-power {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  font: bold 12px ui-monospace, Menlo, monospace;
+  color: #1f3308;
+}
+
+.gbc-switch {
+  position: relative;
+  width: 40px;
+  height: 18px;
+  border-radius: 9px;
+  background: #3d4a32;
+  box-shadow: inset 0 2px 3px #0008;
+}
+
+.gbc-switch::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #e8e8e0;
+  transition: translate 0.15s;
+}
+
+.gbc-power[aria-checked='true'] .gbc-switch {
+  background: #c0392b;
+}
+
+.gbc-power[aria-checked='true'] .gbc-switch::after {
+  translate: 22px 0;
+}
+
+.gbc-bezel {
+  position: relative;
+  padding: 24px 6px 8px;
+  border-radius: 10px 10px 36px 10px;
+  background: #2b2d33;
+}
+
+.gbc-led-row {
+  position: absolute;
+  top: 6px;
+  left: 12px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font: 9px ui-monospace, Menlo, monospace;
+  color: #9a9ca6;
+}
+
+.gbc-led {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #4a2222;
+}
+
+.gbc-led-on {
+  background: #ff3b30;
+  box-shadow: 0 0 6px #ff3b30;
+}
+
+.gbc-screen {
+  position: relative;
+  max-width: 320px;
+  aspect-ratio: 10 / 9;
+  margin-inline: auto;
+  overflow: hidden;
+  background: #3a4230;
+}
+
+.gbc-screen canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated;
+  cursor: pointer;
+}
+
+.gbc-off {
+  display: grid;
+  height: 100%;
+  place-items: center;
+  padding: 16px;
+  text-align: center;
+  font: 13px ui-monospace, Menlo, monospace;
+  color: #aab494;
+}
+
+.gbc-dialogue {
+  position: absolute;
+  inset: auto 4px 4px;
+  display: flex;
+  flex-direction: column;
+  min-height: 92px;
+  padding: 6px 10px 14px;
+  border: 3px double #20281c;
+  border-radius: 6px;
+  background: #f8f8e8;
+  text-align: left;
+  font: 13px / 1.35 ui-monospace, Menlo, monospace;
+  color: #20281c;
+}
+
+.gbc-dialogue strong {
+  text-transform: uppercase;
+}
+
+.gbc-more {
+  position: absolute;
+  right: 8px;
+  bottom: 2px;
+  font-size: 9px;
+}
+
+.gbc-brand {
+  margin-top: 6px;
+  text-align: center;
+  font: bold italic 16px ui-sans-serif, system-ui, sans-serif;
+  letter-spacing: 0.1em;
+}
+
+.gbc-brand i:nth-child(1) {
+  color: #e0407a;
+}
+.gbc-brand i:nth-child(2) {
+  color: #8a6ae0;
+}
+.gbc-brand i:nth-child(3) {
+  color: #7cc21f;
+}
+.gbc-brand i:nth-child(4) {
+  color: #f0c020;
+}
+.gbc-brand i:nth-child(5) {
+  color: #30b0d8;
+}
+
+.gbc-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 26px;
+  padding-inline: 8px;
+}
+
+.gbc-dpad {
+  display: grid;
+  grid-template: repeat(3, 34px) / repeat(3, 34px);
+  touch-action: none;
+  background: linear-gradient(#2b2d33, #2b2d33) center / 34px 34px no-repeat;
+}
+
+.gbc-dpad button {
+  background: #2b2d33;
+}
+
+.gbc-dpad button:active {
+  background: #50535c;
+}
+
+.gbc-up {
+  grid-area: 1 / 2;
+  border-radius: 6px 6px 0 0;
+}
+.gbc-left {
+  grid-area: 2 / 1;
+  border-radius: 6px 0 0 6px;
+}
+.gbc-right {
+  grid-area: 2 / 3;
+  border-radius: 0 6px 6px 0;
+}
+.gbc-down {
+  grid-area: 3 / 2;
+  border-radius: 0 0 6px 6px;
+}
+
+.gbc-ab {
+  display: flex;
+  gap: 16px;
+  rotate: -18deg;
+  touch-action: none;
+}
+
+.gbc-round {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #2b2d33;
+  box-shadow: 0 3px 0 #16171b;
+  font: bold 14px ui-sans-serif, system-ui, sans-serif;
+  color: #c9cbd4;
+}
+
+.gbc-round:active {
+  translate: 0 2px;
+  box-shadow: 0 1px 0 #16171b;
+}
+
+.gbc-a {
+  margin-top: -6px;
+}

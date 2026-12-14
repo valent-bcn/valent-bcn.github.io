@@ -15,8 +15,14 @@ export function Header() {
           >
             {header.email}
           </a>
-          <div className="mt-5">
+          <div className="mt-5 flex flex-wrap gap-3">
             <DownloadButton />
+            <a
+              href="#hobbies"
+              className="inline-block rounded-full border-2 border-ink px-5 py-2 text-sm font-semibold text-ink hover:bg-white/50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+            >
+              Hobbies ↓
+            </a>
           </div>
         </div>
         <img

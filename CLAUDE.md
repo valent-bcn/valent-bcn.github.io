@@ -29,7 +29,7 @@ Personal portfolio hosted on GitHub Pages. It consists of two sections on a sing
 - **CV Accuracy:** Extract dates, roles, education, and copy strictly from `cv-latex/` without fabricating details.
 - **Privacy:** Never publish a phone number or street address, whether in the web CV, `cv.pdf`, or any committed file.
 - **CV / Game Isolation:** Keep game state (player coordinates, input listeners, dialogue state) isolated from React CV UI state to avoid unnecessary re-renders.
-- **GBC Aesthetic & Accessibility:** Stick to a constrained GBC color palette, 16x16 tiles scaled by integers (2x/3x), and support both keyboard controls (Arrow keys/WASD + Enter/Z) and direct click/tap interaction on objects for mobile/mouse users.
+- **GBC Aesthetic & Accessibility:** Stick to a constrained GBC color palette, 16x16 tiles scaled by integers (2x/3x), and support both keyboard controls (WASD to move, O = A button, K = B button; Arrow keys, Enter and Escape also work) and direct click/tap interaction on objects for mobile/mouse users.
 - **Read-Only Source Folders:** Do not modify files inside `cv-latex/` or `cv-hobbies/` unless explicitly requested.
 
 ## Additional Documentation

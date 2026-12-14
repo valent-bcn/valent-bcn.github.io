@@ -10,7 +10,7 @@ The site is fully static. It has no backend, database, analytics or cookies adde
 | Part | State |
 | --- | --- |
 | Web CV and PDF download | Built |
-| Game Boy Color style room to explore personal hobbies | Planned, not built yet |
+| Game Boy Color style room to explore personal hobbies | Built: plants and sport |
 
 ## Project structure
 
@@ -20,6 +20,7 @@ The site is fully static. It has no backend, database, analytics or cookies adde
 ├── src/
 │   ├── main.tsx            Entry point
 │   ├── index.css           Tailwind import and color palette
+│   ├── game/                Game Boy Color room; hobby texts in data/objects.ts
 │   └── components/cv/
 │       ├── CvPage.tsx      Page layout and sections
 │       ├── cvData.ts       All CV text and data

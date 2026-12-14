@@ -1,3 +1,4 @@
+import { Hobbies } from '../../game/Hobbies'
 import { education, jobs, languages, profile, skills } from './cvData'
 import { Entry } from './Entry'
 import { Header } from './Header'
@@ -90,6 +91,10 @@ export function CvPage() {
               </li>
             ))}
           </ul>
+        </Section>
+
+        <Section id="hobbies" title="Hobbies">
+          <Hobbies />
         </Section>
       </main>
     </div>
