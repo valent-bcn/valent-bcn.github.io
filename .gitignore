@@ -1,0 +1,15 @@
+# macOS folder metadata
+.DS_Store
+
+# LaTeX CV source and build files (kept local; images stay tracked)
+cv-latex/*.tex
+cv-latex/*.aux
+cv-latex/*.log
+cv-latex/*.out
+cv-latex/*.fls
+cv-latex/*.fdb_latexmk
+cv-latex/*.synctex.gz
+
+# Dependencies and build output
+node_modules/
+dist/
