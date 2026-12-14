@@ -9,12 +9,19 @@ export function Header() {
         <div>
           <h1 className="text-3xl font-bold text-ink sm:text-4xl">{header.name}</h1>
           <p className="mt-2 tracking-wide text-ink">{header.tagline.join(' • ')}</p>
-          <a
-            href={`mailto:${header.email}`}
-            className="mt-3 inline-block text-sm font-semibold text-ink underline-offset-4 hover:underline"
-          >
-            {header.email}
-          </a>
+          <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm font-semibold text-ink">
+            <a href={`mailto:${header.email}`} className="underline-offset-4 hover:underline">
+              {header.email}
+            </a>
+            <a
+              href={header.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline-offset-4 hover:underline"
+            >
+              LinkedIn
+            </a>
+          </div>
           <div className="mt-5 flex flex-wrap gap-3">
             <DownloadButton />
             <a

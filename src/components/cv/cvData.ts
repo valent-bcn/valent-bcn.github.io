@@ -12,6 +12,7 @@ export const header = {
   name: 'David Branes',
   tagline: ['Supply Chain Planning', 'Data Analytics', 'ERP'],
   email: 'david.brhi@gmail.com',
+  linkedin: 'https://www.linkedin.com/in/david-branes/',
 }
 
 export const profile =
