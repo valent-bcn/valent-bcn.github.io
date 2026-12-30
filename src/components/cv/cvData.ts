@@ -13,6 +13,7 @@ export const header = {
   tagline: ['Supply Chain Planning', 'Data Analytics', 'ERP'],
   email: 'david.brhi@gmail.com',
   linkedin: 'https://www.linkedin.com/in/david-branes/',
+  github: 'https://github.com/valent-bcn?tab=repositories',
 }
 
 export const profile =
